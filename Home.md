@@ -8,12 +8,13 @@ La práctica ha sido realizada por una única participante: María del Pilar Fer
 
 ## Carpetas
 ### src:
-- Contiene un fichero python WebScraper.py que es el encargado de obtener la información de la web www.casadellibro.com/top-libros y obtener un dataset con los datos de los libros más vendidos. 
+Contiene un fichero python WebScraper.py que es el encargado de obtener la información de la web www.casadellibro.com/top-libros y obtener un dataset con los datos de los libros más vendidos. 
 
 ### pdf:
-- PRA1_Web_scraping.pdf. Contiene la descripción de los apartados especificados en el enunciado de la práctica. 
+PRA1_Web_scraping.pdf. Contiene la descripción de los apartados especificados en el enunciado de la práctica. 
 
 ### dataset
-- top-libros-leidos.csv. Contiene el dataset generado en el mes de marzo. 
+top-libros-leidos.csv. Contiene el dataset generado en el mes de marzo. 
 
-### DOI: contiene el DOI que enlaza con el dataset subido en Zenodo.
+### DOI: 
+Contiene el DOI que enlaza con el dataset subido en Zenodo.
